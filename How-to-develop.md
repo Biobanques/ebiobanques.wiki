@@ -10,6 +10,8 @@ To use PHPUnit, you need to download it. The easyiest way is to use command line
 `wget https://phar.phpunit.de/phpunit.phar`
 `chmod +x phpunit.phar`
 `mv phpunit.phar /usr/local/bin/phpunit`
+Then you need the dependency PHPUnit_Story. tO add it with pear : 
+`sudo ./pear install phpunit/PHPUnit_Story`
 Then you can launch a test with a command line
 
 
