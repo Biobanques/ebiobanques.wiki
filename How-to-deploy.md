@@ -1,0 +1,18 @@
+# Install the tools
+* Install Apache2
+* Install PHP >5.3
+* Install MongoDB > 2.4
+
+# Install the webapplication
+* Copy the php sources files into a folder
+* Set the write permissions on the folder ./asset and ./protected/runtime
+* Create a database ebiobanques
+
+# Configure the application
+* Copy the file CommonProperties_default.php to CommonProperties.php and set your properties
+
+# Configure the cron tasks
+* Add the cron  tasks to send email. For exampel for each 5 minutes :+1: `*/5 * * * * /var/www/vhosts/myhost/ebiobanques/protected/yiic sendmail &> /dev/null`
+
+
+ 
