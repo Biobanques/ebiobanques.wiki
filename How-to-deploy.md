@@ -12,7 +12,7 @@
 * Copy the file CommonProperties_default.php to CommonProperties.php and set your properties
 
 # Configure the cron tasks
-* Add the cron  tasks to send email. For exampel for each 5 minutes 
+* Add the cron  tasks to send email. For exampel for each 5 minutes. For exampel, under unix environnment , use `crontab -e` then add
  `*/5 * * * * /var/www/vhosts/myhost/ebiobanques/protected/yiic sendmail &> /dev/null`
 
 
