@@ -2,6 +2,7 @@
 * Install Apache2
 * Install PHP >5.3
 * Install MongoDB > 2.4
+* Install PECL mongo >= 1.5.0
 
 # Install the webapplication
 * Copy the php sources files into a folder
