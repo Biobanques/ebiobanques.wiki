@@ -1,1 +1,0 @@
-A demo site for ebiobanques is available at the following url : http://de519.ispfr.net/demo-ebiobanques/ 
