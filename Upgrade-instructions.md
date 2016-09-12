@@ -15,6 +15,11 @@ General upgrade instructions
 - Check if everything is OK, if not — revert from backup and post  
   issues to ebiobanques issue tracker.  
   
+--Upgrading form 1.8
+Apply the followings commands  
+  
+$CURRENTPATH/../ebiobanques/protected/yiic extractcontact
+
 --Upgrading form 1.5  
 Nothing to apply  
   
