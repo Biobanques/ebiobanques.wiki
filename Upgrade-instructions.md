@@ -14,6 +14,12 @@ General upgrade instructions
 - Clean up your 'assets' folder.  
 - Check if everything is OK, if not — revert from backup and post  
   issues to ebiobanques issue tracker.  
+
+--Upgrading from 1.9.0
+Apply the followings commands 
+ 
+$CURRENTPATH/../ebiobanques/protected/yiic extractdatefrommongoid  
+$CURRENTPATH/../ebiobanques/protected/yiic harmonizeinactifprofiluser
   
 --Upgrading form 1.8.6
 Apply the followings commands  
